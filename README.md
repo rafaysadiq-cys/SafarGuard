@@ -11,7 +11,7 @@
 
 ---
 
-## 📄 Project Deliverables (For Review)
+## Project Deliverables (For Review)
 
 | Document | Description | Link |
 | :--- | :--- | :--- |
@@ -20,13 +20,13 @@
 
 ---
 
-## 🚀 Overview
+## Overview
 
 **SafarGuard** is a desktop AI navigation and road-safety analytics application built for **Multan's road network**. Unlike standard navigation apps that optimize only for shortest distance or travel time, SafarGuard predicts road-segment accident risk across different times of day (**Morning, Afternoon, Evening, Night**) using Machine Learning and finds the **safest route** using a risk-weighted **A\*** search algorithm.
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 1. **Safe Route Finder**
    - Compares **Safest Route** vs. **Shortest Route** side-by-side on an interactive Multan map.
@@ -42,7 +42,7 @@
 
 ---
 
-## 📊 Real Dataset & Results
+## Real Dataset & Results
 
 - **Network & Data:** `42` junctions (`locations.json`), `79` road segments (`roads.csv`), `1,608` accident records (`accidents.csv`), `316` training rows (`79 × 4` time periods).
 - **ML Risk Classifiers (80/20 Stratified Split):**
@@ -54,7 +54,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Language:** Python 3
 - **GUI & Visualization:** CustomTkinter, Matplotlib
@@ -63,7 +63,7 @@
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 1. Navigate to the `SafarGuard` folder:
    ```bash
@@ -81,7 +81,7 @@
 
 ---
 
-## 👥 Team & Responsibilities
+## Team & Responsibilities
 
 | Member | Registration ID | Responsibilities |
 | :--- | :---: | :--- |
