@@ -81,9 +81,9 @@
 
 ---
 
-## 👥 Team & Contribution (55% / 45%)
+## 👥 Team & Responsibilities
 
-| Member | Registration ID | Contribution | Responsibilities |
-| :--- | :---: | :---: | :--- |
-| **Abdul Rafay Sadiq** | `243705` | **55%** | A\*, Dijkstra &amp; BFS search algorithms, AI Route Player, Figma UI design, CustomTkinter GUI, interactive map, Multan junction mapping &amp; system integration |
-| **Maryam Ahmad** | `243626` | **45%** | Machine-learning risk model (Decision Tree, Random Forest, Logistic Regression), severity-weighted risk scoring, data preparation &amp; crash-cause analytics |
+| Member | Registration ID | Responsibilities |
+| :--- | :---: | :--- |
+| **Abdul Rafay Sadiq** | `243705` | A\*, Dijkstra &amp; BFS search algorithms, AI Route Player, Figma UI design, CustomTkinter GUI, interactive map, Multan junction mapping &amp; system integration |
+| **Maryam Ahmad** | `243626` | Machine-learning risk model (Decision Tree, Random Forest, Logistic Regression), severity-weighted risk scoring, data preparation &amp; crash-cause analytics |
