@@ -1,0 +1,6 @@
+.venv/
+SafarGuard/.venv/
+__pycache__/
+*.pyc
+~$*.docx
+~$*.pptx

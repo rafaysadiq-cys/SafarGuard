@@ -1,0 +1,80 @@
+segment_id,from_node,to_node,road_name,length_km,road_type,surface_condition,speed_limit,lanes,traffic_density,lighting,junction_count
+SEG_001,N01,N02,Kutchery Road,0.53,Arterial,Good,50,4,High,Good,2
+SEG_002,N02,N03,Old City Circular Rd,0.72,Collector,Fair,40,2,High,Adequate,4
+SEG_003,N03,N04,Walled City Bazar Rd,0.57,Local,Poor,30,2,High,Poor,5
+SEG_004,N04,N05,Haram to Delhi Gate Rd,0.76,Local,Fair,30,2,Medium,Poor,3
+SEG_005,N05,N06,Circular Ring Rd,0.62,Collector,Fair,40,2,Medium,Adequate,3
+SEG_006,N06,N07,Fort Access Rd,0.78,Collector,Good,40,2,Low,Good,2
+SEG_007,N07,N02,Fort Road,0.59,Collector,Good,40,2,Medium,Good,2
+SEG_008,N02,N30,Qasim Bagh Link,0.53,Local,Good,30,2,Low,Good,1
+SEG_009,N30,N07,Shrine Link Rd,0.35,Local,Good,30,2,Low,Good,1
+SEG_010,N01,N29,Arts Council Road,0.37,Arterial,Good,50,4,Medium,Good,1
+SEG_011,N29,N12,SP Chowk Link,0.35,Collector,Good,40,2,Medium,Good,2
+SEG_012,N01,N12,Officers Colony Rd,0.75,Arterial,Good,50,4,High,Good,2
+SEG_013,N12,N23,Tariq Road,0.8,Arterial,Good,50,4,Medium,Good,2
+SEG_014,N23,N35,Bomanji Link,0.87,Collector,Good,40,2,Low,Good,1
+SEG_015,N35,N15,Mall Road Cantt,0.52,Arterial,Good,50,4,Medium,Good,2
+SEG_016,N15,N34,Raza Hall Boulevard,0.72,Collector,Fair,40,2,Medium,Adequate,2
+SEG_017,N34,N14,Aziz Hotel Crossing,0.62,Collector,Good,40,2,Medium,Good,2
+SEG_018,N14,N13,Station Road,0.86,Arterial,Good,50,4,High,Good,3
+SEG_019,N15,N14,Nawan Cantt Road,0.97,Arterial,Good,50,4,High,Good,2
+SEG_020,N15,N16,Nishtar Hospital Rd,0.84,Arterial,Good,50,4,High,Good,3
+SEG_021,N16,N32,Abdali Road Link,0.51,Collector,Good,40,2,Medium,Good,2
+SEG_022,N32,N22,MDA Boulevard,0.5,Collector,Good,40,2,Medium,Good,1
+SEG_023,N22,N12,MDA to SP Road,0.89,Collector,Good,40,2,Medium,Good,2
+SEG_024,N22,N31,Nawan Shehr Link,0.61,Collector,Fair,40,2,High,Adequate,3
+SEG_025,N31,N01,Kutchery Central,0.77,Arterial,Good,50,4,High,Good,2
+SEG_026,N31,N03,Bohar Gate Link,0.59,Collector,Fair,40,2,High,Adequate,3
+SEG_027,N31,N17,Dera Adda Road,0.84,Arterial,Good,50,4,High,Good,2
+SEG_028,N16,N17,Nishtar to Dera Rd,1.0,Arterial,Good,50,4,High,Good,2
+SEG_029,N17,N18,Kalma Chowk Road,1.29,Arterial,Fair,50,4,High,Adequate,3
+SEG_030,N18,N20,Bahawalpur Road (City),1.6,Highway,Good,60,4,High,Adequate,4
+SEG_031,N20,N21,Bus Stand Link Rd,0.93,Arterial,Poor,40,4,High,Poor,5
+SEG_032,N20,N19,Vehari Road,1.45,Highway,Good,70,6,High,Good,3
+SEG_033,N21,N05,Delhi Gate Link,1.93,Collector,Poor,40,2,Medium,Poor,4
+SEG_034,N01,N11,Chungi No 6 Link,1.25,Arterial,Good,50,4,High,Good,2
+SEG_035,N11,N24,Chungi 6 to 7 Rd,0.58,Collector,Fair,40,2,Medium,Adequate,2
+SEG_036,N24,N25,Chungi 7 to 8 Rd,0.4,Collector,Fair,40,2,Medium,Adequate,2
+SEG_037,N25,N08,Chungi No 9 Arterial,0.4,Arterial,Good,50,4,High,Good,3
+SEG_038,N11,N08,Bosan Road Central,0.86,Arterial,Good,50,4,High,Good,2
+SEG_039,N08,N28,Sports Complex Link,1.19,Collector,Good,40,2,Low,Good,1
+SEG_040,N28,N33,Suraj Miani Road,2.6,Collector,Fair,40,2,Low,Adequate,2
+SEG_041,N33,N35,Cantt Outer Link,1.87,Local,Poor,30,2,Low,None,3
+SEG_042,N08,N09,Bosan Road (Gulgasht),1.76,Arterial,Good,60,4,High,Good,2
+SEG_043,N08,N26,Peer Khurshid Zia Rd,1.25,Collector,Good,50,2,Medium,Good,2
+SEG_044,N26,N09,Gulgasht Link Rd,1.01,Collector,Good,40,2,Medium,Good,2
+SEG_045,N09,N27,Bosan Road (North),2.68,Arterial,Good,60,4,Medium,Good,2
+SEG_046,N27,N10,BZU University Highway,3.06,Highway,Good,70,6,Medium,Good,2
+SEG_047,N09,N10,Bosan Road Direct,5.68,Highway,Good,70,6,High,Good,3
+SEG_048,N26,N27,Northern Bypass East,3.2,Ring Road,Good,60,4,Low,Good,1
+SEG_049,N28,N27,Northern Bypass West,4.74,Ring Road,Good,60,4,Low,Adequate,1
+SEG_050,N12,N11,Officers Club Road,0.96,Collector,Good,40,2,Medium,Good,2
+SEG_051,N23,N28,Askari Link Rd,2.56,Collector,Good,40,2,Low,Good,1
+SEG_052,N32,N17,Abdali to Dera Adda,0.59,Collector,Good,40,2,Medium,Good,2
+SEG_053,N17,N14,Dera to Aziz Hotel,1.92,Collector,Fair,40,2,Medium,Adequate,3
+SEG_054,N18,N04,Haram Gate Old Link,1.18,Local,Poor,30,2,Medium,Poor,4
+SEG_055,N18,N21,Lari Adda Access,2.03,Collector,Fair,40,2,High,Adequate,3
+SEG_056,N06,N24,Daulat to Chungi 7,2.07,Collector,Fair,40,2,Medium,Adequate,2
+SEG_057,N07,N25,Fort to Chungi 8,1.72,Collector,Fair,40,2,Medium,Adequate,2
+SEG_058,N25,N26,Gulgasht Commercial Link,1.44,Collector,Good,40,2,Medium,Good,2
+SEG_059,N34,N33,Cantt Bypass Road,2.11,Local,Poor,30,2,Low,None,3
+SEG_060,N13,N34,Railway Colony Rd,1.19,Collector,Good,40,2,Medium,Good,1
+SEG_061,N16,N22,Hospital Emergency Link,0.72,Collector,Good,40,2,High,Good,2
+SEG_062,N29,N22,Sports Grounds Road,0.83,Local,Good,30,2,Low,Good,1
+SEG_063,N19,N21,Vehari Bypass Link,1.77,Highway,Good,60,4,High,Adequate,3
+SEG_064,N11,N28,Model Town Link,1.72,Collector,Good,40,2,Low,Good,1
+SEG_065,N14,N32,Cantt Commercial Road,1.72,Collector,Good,40,2,Low,Good,1
+SEG_066,N23,N16,Tariq to Nishtar Link,0.78,Collector,Good,40,2,Medium,Good,2
+SEG_067,N35,N12,Cantt Officers Mess Rd,1.59,Collector,Good,40,2,Low,Good,1
+SEG_068,N24,N08,Chungi 7 to 9 Link,0.72,Collector,Good,40,2,Medium,Good,2
+SEG_069,N20,N36,Bahawalpur Rd (BCG to Bypass),3.92,Highway,Poor,60,4,High,Poor,5
+SEG_070,N19,N36,Vehari to Bahawalpur Bypass,2.59,Highway,Good,70,4,Medium,Adequate,2
+SEG_071,N36,N37,Bahawalpur Rd (Nag Shah Corridor),3.38,Highway,Poor,70,4,High,Poor,6
+SEG_072,N37,N38,Bahawalpur Rd (Southern Interchange),4.55,Highway,Fair,80,4,High,Adequate,4
+SEG_073,N38,N39,Bahawalpur Rd (Industrial Area),5.47,Highway,Fair,70,4,High,Adequate,3
+SEG_074,N39,N40,Bahawalpur Rd (Chak 5-Faiz Link),6.3,Highway,Good,70,4,Medium,Good,2
+SEG_075,N40,N41,Air University AUMC Campus Road,3.48,Arterial,Good,50,4,Low,Good,1
+SEG_076,N13,N42,Shujabad Express Link,12.84,Arterial,Good,60,4,Low,Good,1
+SEG_077,N17,N42,Old Shujabad Road,14.06,Collector,Fair,50,2,Medium,Adequate,2
+SEG_078,N42,N38,Southern Bypass Expressway,5.4,Highway,Good,80,6,Low,Good,1
+SEG_079,N38,N41,Southern Bypass to AUMC Direct,14.55,Highway,Good,70,4,Low,Good,1

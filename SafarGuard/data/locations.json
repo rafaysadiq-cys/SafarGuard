@@ -1,0 +1,296 @@
+[
+  {
+    "node_id": "N01",
+    "name": "Kutchery Chowk",
+    "latitude": 30.1985,
+    "longitude": 71.4682,
+    "major": true
+  },
+  {
+    "node_id": "N02",
+    "name": "Ghanta Ghar (Clock Tower)",
+    "latitude": 30.197,
+    "longitude": 71.4725,
+    "major": true
+  },
+  {
+    "node_id": "N03",
+    "name": "Bohar Gate",
+    "latitude": 30.1912,
+    "longitude": 71.474,
+    "major": false
+  },
+  {
+    "node_id": "N04",
+    "name": "Haram Gate",
+    "latitude": 30.1885,
+    "longitude": 71.4782,
+    "major": false
+  },
+  {
+    "node_id": "N05",
+    "name": "Delhi Gate",
+    "latitude": 30.192,
+    "longitude": 71.484,
+    "major": false
+  },
+  {
+    "node_id": "N06",
+    "name": "Daulat Gate",
+    "latitude": 30.1965,
+    "longitude": 71.4828,
+    "major": false
+  },
+  {
+    "node_id": "N07",
+    "name": "Shah Rukn-e-Alam Shrine",
+    "latitude": 30.1992,
+    "longitude": 71.4768,
+    "major": true
+  },
+  {
+    "node_id": "N08",
+    "name": "Chungi No. 9",
+    "latitude": 30.214,
+    "longitude": 71.468,
+    "major": true
+  },
+  {
+    "node_id": "N09",
+    "name": "Gulgasht Gol Bagh",
+    "latitude": 30.2285,
+    "longitude": 71.4695,
+    "major": true
+  },
+  {
+    "node_id": "N10",
+    "name": "BZU University Gate",
+    "latitude": 30.265,
+    "longitude": 71.503,
+    "major": true
+  },
+  {
+    "node_id": "N11",
+    "name": "Chungi No. 6",
+    "latitude": 30.2075,
+    "longitude": 71.4678,
+    "major": false
+  },
+  {
+    "node_id": "N12",
+    "name": "SP Chowk",
+    "latitude": 30.2015,
+    "longitude": 71.4625,
+    "major": false
+  },
+  {
+    "node_id": "N13",
+    "name": "Multan Cantt Station",
+    "latitude": 30.185,
+    "longitude": 71.442,
+    "major": true
+  },
+  {
+    "node_id": "N14",
+    "name": "Aziz Hotel Chowk",
+    "latitude": 30.1895,
+    "longitude": 71.4475,
+    "major": false
+  },
+  {
+    "node_id": "N15",
+    "name": "Mall Plaza Cantt",
+    "latitude": 30.196,
+    "longitude": 71.451,
+    "major": true
+  },
+  {
+    "node_id": "N16",
+    "name": "Nishtar Hospital Chowk",
+    "latitude": 30.1925,
+    "longitude": 71.458,
+    "major": true
+  },
+  {
+    "node_id": "N17",
+    "name": "Dera Adda Chowk",
+    "latitude": 30.187,
+    "longitude": 71.465,
+    "major": true
+  },
+  {
+    "node_id": "N18",
+    "name": "Kalma Chowk",
+    "latitude": 30.181,
+    "longitude": 71.4735,
+    "major": true
+  },
+  {
+    "node_id": "N19",
+    "name": "Vehari Chowk",
+    "latitude": 30.165,
+    "longitude": 71.492,
+    "major": true
+  },
+  {
+    "node_id": "N20",
+    "name": "BCG Chowk (Bahawalpur Rd)",
+    "latitude": 30.174,
+    "longitude": 71.485,
+    "major": true
+  },
+  {
+    "node_id": "N21",
+    "name": "General Bus Stand",
+    "latitude": 30.1785,
+    "longitude": 71.491,
+    "major": false
+  },
+  {
+    "node_id": "N22",
+    "name": "MDA Chowk",
+    "latitude": 30.1945,
+    "longitude": 71.4635,
+    "major": false
+  },
+  {
+    "node_id": "N23",
+    "name": "Tariq Road Crossing",
+    "latitude": 30.198,
+    "longitude": 71.456,
+    "major": false
+  },
+  {
+    "node_id": "N24",
+    "name": "Chungi No. 7",
+    "latitude": 30.2095,
+    "longitude": 71.4725,
+    "major": false
+  },
+  {
+    "node_id": "N25",
+    "name": "Chungi No. 8",
+    "latitude": 30.212,
+    "longitude": 71.4705,
+    "major": false
+  },
+  {
+    "node_id": "N26",
+    "name": "Peer Khurshid Zia Rd",
+    "latitude": 30.222,
+    "longitude": 71.475,
+    "major": false
+  },
+  {
+    "node_id": "N27",
+    "name": "Northern Bypass Chowk",
+    "latitude": 30.246,
+    "longitude": 71.485,
+    "major": true
+  },
+  {
+    "node_id": "N28",
+    "name": "Sports Complex",
+    "latitude": 30.218,
+    "longitude": 71.459,
+    "major": false
+  },
+  {
+    "node_id": "N29",
+    "name": "Arts Council",
+    "latitude": 30.2005,
+    "longitude": 71.4655,
+    "major": false
+  },
+  {
+    "node_id": "N30",
+    "name": "Qasim Fort Park",
+    "latitude": 30.2008,
+    "longitude": 71.475,
+    "major": false
+  },
+  {
+    "node_id": "N31",
+    "name": "Nawan Shehr Chowk",
+    "latitude": 30.193,
+    "longitude": 71.469,
+    "major": true
+  },
+  {
+    "node_id": "N32",
+    "name": "Abdali Road Crossing",
+    "latitude": 30.191,
+    "longitude": 71.462,
+    "major": false
+  },
+  {
+    "node_id": "N33",
+    "name": "Suraj Miani Chowk",
+    "latitude": 30.21,
+    "longitude": 71.438,
+    "major": false
+  },
+  {
+    "node_id": "N34",
+    "name": "Raza Hall Cantt",
+    "latitude": 30.194,
+    "longitude": 71.445,
+    "major": false
+  },
+  {
+    "node_id": "N35",
+    "name": "Bomanji Chowk Cantt",
+    "latitude": 30.199,
+    "longitude": 71.448,
+    "major": false
+  },
+  {
+    "node_id": "N36",
+    "name": "Bahawalpur Bypass Chowk",
+    "latitude": 30.145,
+    "longitude": 71.498,
+    "major": true
+  },
+  {
+    "node_id": "N37",
+    "name": "Nag Shah Chowk",
+    "latitude": 30.118,
+    "longitude": 71.502,
+    "major": true
+  },
+  {
+    "node_id": "N38",
+    "name": "Southern Bypass Interchange",
+    "latitude": 30.085,
+    "longitude": 71.5035,
+    "major": true
+  },
+  {
+    "node_id": "N39",
+    "name": "Industrial Estate Chowk",
+    "latitude": 30.045,
+    "longitude": 71.5045,
+    "major": false
+  },
+  {
+    "node_id": "N40",
+    "name": "Chak 5-Faiz Junction",
+    "latitude": 29.995,
+    "longitude": 71.5055,
+    "major": true
+  },
+  {
+    "node_id": "N41",
+    "name": "Air University (AUMC)",
+    "latitude": 29.9687,
+    "longitude": 71.506,
+    "major": true
+  },
+  {
+    "node_id": "N42",
+    "name": "Southern Bypass Link",
+    "latitude": 30.085,
+    "longitude": 71.455,
+    "major": true
+  }
+]
