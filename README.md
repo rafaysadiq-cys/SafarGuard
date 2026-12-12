@@ -3,7 +3,7 @@
   <h1>SafarGuard AI</h1>
   <p><strong>AI-Based Accident Risk Prediction &amp; Safe Route Recommendation System (Multan)</strong></p>
   <p>
-    <em>CS344L Artificial Intelligence Lab — Semester Project</em><br/>
+    CS344L Artificial Intelligence Lab - Semester Project<br/>
     <strong>Department of Cyber Security, Air University, Multan Campus</strong><br/>
     Submitted to: <strong>Mr. Muhammad Asad Ullah Khalid</strong>
   </p>
@@ -65,6 +65,11 @@
 
 ## How to Run
 
+### Option 1: Portable Windows App (No Python or Downloads Required)
+1. Download `SafarGuard.exe` from the [Latest Release](https://github.com/rafaysadiq-cys/SafarGuard/releases/latest).
+2. Double-click `SafarGuard.exe` to launch the app directly on any Windows PC.
+
+### Option 2: Run from Source
 1. Navigate to the `SafarGuard` folder:
    ```bash
    cd SafarGuard
@@ -77,7 +82,7 @@
    ```bash
    python main.py
    ```
-   *(Or double-click `SafarGuard/Run_SafarGuard.bat` on Windows.)*
+   Or double-click `SafarGuard/Run_SafarGuard.bat` on Windows.
 
 ---
 
